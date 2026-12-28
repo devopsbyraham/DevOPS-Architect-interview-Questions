@@ -164,17 +164,7 @@ stage('Build image') {
 | Multibranch | Pipeline per discovered branch/PR |
 | `post` | Actions after a Pipeline/stage |
 
-## Hands-on practice checklist
 
-- [ ] Create a Freestyle job and a Pipeline job.
-- [ ] Create a Jenkinsfile with checkout, build, test, and post actions.
-- [ ] Configure a Git webhook and Multibranch Pipeline.
-- [ ] Add a credential and use it without printing the secret.
-- [ ] Connect an agent and run a labeled stage.
-- [ ] Build and push a Docker image.
-- [ ] Add parallel tests and a production approval.
-- [ ] Simulate an agent outage and diagnose it.
-- [ ] Practice backup and restore in a test environment.
 
 **Interview tip:** For senior roles, explain the design decision, trade-off, failure mode, security control, and how you would verify the result—not just the Jenkins syntax.
 
