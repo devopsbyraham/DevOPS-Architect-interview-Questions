@@ -142,18 +142,7 @@
 | RTO | Target time to restore |
 | RPO | Target data-loss window |
 
-## Hands-on practice checklist
 
-- [ ] Define an SLI and SLO for a sample web service.
-- [ ] Calculate the error budget for a 30-day window.
-- [ ] Build a dashboard for latency, traffic, errors, and saturation.
-- [ ] Create actionable alerts with runbook links.
-- [ ] Use logs and traces to investigate a slow request.
-- [ ] Simulate a dependency outage and test timeout/retry behavior.
-- [ ] Write an incident timeline and blameless postmortem.
-- [ ] Document an RTO/RPO and test a restore procedure.
-- [ ] Run a load test and identify the saturation point.
-- [ ] Review alert noise and improve paging rules.
 
 **Interview tip:** Structure scenario answers as: user impact → scope → evidence → mitigation → recovery validation → root cause → prevention. Explain trade-offs and how you measure improvement.
 
